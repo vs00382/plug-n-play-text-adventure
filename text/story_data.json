@@ -1,0 +1,55 @@
+{
+  "start_scene": {
+    "id": "start_scene",
+    "title": "The Drenched Archive",
+    "description": "The air in Sector 43 is thick with ozone and dust. Your terminal flickers, displaying the day's routine re-indexing quota. Below the screen, the only physical clue to your existence: a stained cup labeled 'K-93'.",
+    "image": "res://assets/img/archive_terminal.png",
+    "choices": [
+      {
+        "text": "Start the routine re-indexing process.",
+        "next_scene_id": "routine_work"
+      },
+      {
+        "text": "Ignore the quota. Search for the 'unstable' archives.",
+        "next_scene_id": "search_unstable"
+      },
+      {
+        "text": "Look closely at the name 'K-93' on the cup.",
+        "next_scene_id": "look_at_cup"
+      }
+    ]
+  },
+  "routine_work": {
+    "id": "routine_work",
+    "title": "A Day Like Any Other",
+    "description": "Hours pass in a haze of blinking cursors and recycled air. You file 30 identities—all synthetic, all obsolete. The mundane repetition is almost reassuring.",
+    "choices": [
+      {
+        "text": "Continue working (Go to 'start_scene').",
+        "next_scene_id": "start_scene"
+      },
+      {
+        "text": "A fragment slips into your mind: 'The taste of salt water.'",
+        "next_scene_id": "identity_leak",
+        "effect": {
+          "reality_drift": 1
+        }
+      }
+    ]
+  },
+  "identity_leak": {
+    "id": "identity_leak",
+    "title": "The Salt on the Tongue",
+    "description": "You gag slightly. Salt water? The Archive has been dry for decades. You check your logs. Nothing is amiss, yet the flavor persists. You feel less like K-93.",
+    "choices": [
+      {
+        "text": "Dismiss it. It must be a circuit error.",
+        "next_scene_id": "routine_work"
+      },
+      {
+        "text": "Embrace the sensation. What else is missing?",
+        "next_scene_id": "search_unstable"
+      }
+    ]
+  }
+}

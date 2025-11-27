@@ -1,0 +1,34 @@
+[gd_scene load_steps=2 format=3 uid="uid://byyd1vkp8hi4h"]
+
+[ext_resource type="Script" uid="uid://do3x63jicmqo5" path="res://scripts/game.gd" id="1_uwrxv"]
+
+[node name="Game" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_uwrxv")
+
+[node name="UI_Container" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TitleLabel" type="Label" parent="UI_Container"]
+layout_mode = 2
+
+[node name="ImageContainer" type="TextureRect" parent="UI_Container"]
+layout_mode = 2
+
+[node name="DescriptionText" type="RichTextLabel" parent="UI_Container"]
+layout_mode = 2
+
+[node name="ChoicesContainer" type="VBoxContainer" parent="UI_Container"]
+layout_mode = 2
+
+[node name="ChoiceButton1" type="Button" parent="UI_Container/ChoicesContainer"]
+layout_mode = 2
+
+[node name="ChoiceButton2" type="Button" parent="UI_Container/ChoicesContainer"]
+layout_mode = 2
+
+[node name="ChoiceButton3" type="Button" parent="UI_Container/ChoicesContainer"]
+layout_mode = 2
